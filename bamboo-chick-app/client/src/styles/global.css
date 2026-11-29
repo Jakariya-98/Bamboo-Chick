@@ -94,6 +94,34 @@ label { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform:
 .g4 { grid-template-columns: repeat(4, 1fr); } .g3 { grid-template-columns: repeat(3, 1fr); } .g2 { grid-template-columns: repeat(2, 1fr); }
 .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .spread { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.report-month-picker { position: relative; width: auto; }
+.report-month-field { display: inline-flex; min-height: 44px; align-items: center; border: 1px solid #c9c6b8; background: #fbf9f4; }
+.report-month-field button { height: 42px; border: 0; padding: 0 5px; background: transparent; font: inherit; color: var(--ink); }
+.report-month-field button:hover { background: var(--green-l); }
+.report-month-trigger { padding-left: 12px !important; }
+.report-year-trigger { font-weight: 600 !important; }
+.report-calendar-icon {
+  display: grid;
+  place-items: center;
+  padding: 0 12px 0 6px;
+}
+.report-calendar-icon svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+.report-picker-popover { position: absolute; z-index: 40; top: calc(100% + 2px); left: 0; width: 220px; border: 1px solid #c9c6b8; background: #fbf9f4; box-shadow: 0 8px 20px rgba(32,49,40,.16); }
+.report-year-list { max-height: 240px; overflow-y: auto; overscroll-behavior: contain; }
+.report-year-option, .report-month-option { display: block; width: 100%; min-height: 36px; border: 0; padding: 7px 12px; background: transparent; color: var(--ink); font: inherit; text-align: left; }
+.report-year-option:hover, .report-month-option:hover, .report-year-option.selected, .report-month-option.selected { background: var(--green-l); }
+.report-year-option.selected, .report-month-option.selected { font-weight: 700; }
+.report-month-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 6px; }
+.report-month-option { text-align: center; }
 .section { margin: 56px 0; }
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 th, td { text-align: left; padding: 11px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }

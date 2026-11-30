@@ -16,26 +16,44 @@ export const tokenStore = {
   clear: () => { memoryToken = null; try { localStorage.removeItem(TOKEN_KEY); } catch { /* ignore */ } }
 };
 
-async function request(path, { method = 'GET', body, query } = {}) {
-  const qs = query ? '?' + new URLSearchParams(Object.entries(query).filter(([, v]) => v !== undefined && v !== '')) : '';
+async function request(path, { method = 'GET', body, query, guestToken } = {}) {
+  const qs = query
+    ? '?' + new URLSearchParams(
+        Object.entries(query).filter(([, v]) => v !== undefined && v !== '')
+      )
+    : '';
+
   const headers = { 'Content-Type': 'application/json' };
+
   const token = tokenStore.get();
   if (token) headers.Authorization = `Bearer ${token}`;
 
+  // Private access token for guest order slips.
+  if (guestToken) headers['X-Guest-Order-Token'] = guestToken;
+
   let res;
+
   try {
-    res = await fetch(BASE + path + qs, { method, headers, body: body ? JSON.stringify(body) : undefined });
+    res = await fetch(BASE + path + qs, {
+      method,
+      headers,
+      body: body ? JSON.stringify(body) : undefined
+    });
   } catch {
     throw new Error('Cannot reach the server. Is the API running?');
   }
+
   const data = await res.json().catch(() => ({}));
+
   if (!res.ok) {
     const err = new Error(data.message || `Request failed (${res.status})`);
     err.status = res.status;
     throw err;
   }
+
   return data;
 }
+
 
 async function uploadRequest(path, file, fields = {}) {
   const form = new FormData();
@@ -75,9 +93,9 @@ export const api = {
 
   // orders
   quote: (data) => request('/orders/quote', { method: 'POST', body: data }),
-  placeOrder: (data) => request('/orders', { method: 'POST', body: data }),
-  myOrders: () => request('/orders/my'),
-  order: (id) => request(`/orders/${id}`),
+ placeOrder: (data) => request('/orders', { method: 'POST', body: data }),
+myOrders: () => request('/orders/my'),
+order: (id, guestToken) => request(`/orders/${id}`, { guestToken }),
   requestCancel: (id, reason) => request(`/orders/${id}/cancel-request`, { method: 'PATCH', body: { reason } }),
   allOrders: (status) => request('/orders', { query: { status } }),
   setOrderStatus: (id, status) => request(`/orders/${id}/status`, { method: 'PATCH', body: { status } }),

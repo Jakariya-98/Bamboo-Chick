@@ -9,11 +9,9 @@ import ProductDetail from './pages/ProductDetail.jsx';
 import Cart from './pages/Cart.jsx';
 import Checkout from './pages/Checkout.jsx';
 import OrderSlip from './pages/OrderSlip.jsx';
-import MyOrders from './pages/MyOrders.jsx';
 import Blog from './pages/Blog.jsx';
 import Manufacturer from './pages/Manufacturer.jsx';
 import Login from './pages/Login.jsx';
-import Register from './pages/Register.jsx';
 import NotFound from './pages/NotFound.jsx';
 
 import SellerLayout from './pages/seller/SellerLayout.jsx';
@@ -30,8 +28,6 @@ import AdminOverview from './pages/admin/AdminOverview.jsx';
 import AdminUsers from './pages/admin/AdminUsers.jsx';
 import AdminManufacturer from './pages/admin/AdminManufacturer.jsx';
 
-const buyer = (el) => <ProtectedRoute roles={['buyer']}>{el}</ProtectedRoute>;
-
 export default function App() {
   return (
     <Routes>
@@ -44,13 +40,12 @@ export default function App() {
         <Route path="manufacturer" element={<Manufacturer />} />
         <Route path="cart" element={<Cart />} />
         <Route path="login" element={<Login />} />
-        <Route path="register" element={<Register />} />
 
-        {/* Buyer */}
-        <Route path="checkout" element={buyer(<Checkout />)} />
-        <Route path="orders" element={buyer(<MyOrders />)} />
-        {/* Order slip: buyer (own orders), seller and admin */}
-        <Route path="orders/:id" element={<ProtectedRoute><OrderSlip /></ProtectedRoute>} />
+{/* Customer checkout — no buyer login required */}
+<Route path="checkout" element={<Checkout />} />
+
+{/* Order slip — guest token, buyer ownership, or staff login is checked by backend */}
+<Route path="orders/:id" element={<OrderSlip />} />
 
         {/* Seller */}
         <Route path="seller" element={<ProtectedRoute roles={['seller', 'admin']}><SellerLayout /></ProtectedRoute>}>

@@ -1,3 +1,4 @@
+
 import mongoose from 'mongoose';
 
 export const ORDER_STATUS = ['Pending', 'Shipped', 'Delivered', 'Cancellation requested', 'Cancelled'];
@@ -5,7 +6,7 @@ export const ORDER_STATUS = ['Pending', 'Shipped', 'Delivered', 'Cancellation re
 const orderItemSchema = new mongoose.Schema(
   {
     product: { type: mongoose.Schema.Types.ObjectId, ref: 'Product', required: true },
-    name: { type: String, required: true },          // copied so the slip never changes
+    name: { type: String, required: true },
     tone: String,
     category: String,
     sizeKey: { type: String, required: true },
@@ -18,17 +19,36 @@ const orderItemSchema = new mongoose.Schema(
 
 const orderSchema = new mongoose.Schema(
   {
-    orderNo: { type: String, unique: true },          // e.g. BC-1001
-    buyer: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true, index: true },
+    orderNo: { type: String, unique: true },
+
+    // Optional: guest orders do not have a buyer account.
+    // Existing buyer orders keep their original buyer reference.
+    buyer: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      default: null,
+      index: true
+    },
+
+    // Hashed private token used to access a guest order slip securely.
+    guestAccessTokenHash: {
+      type: String,
+      select: false,
+      unique: true,
+      sparse: true
+    },
+
     customer: {
       name: { type: String, required: true },
       phone: { type: String, required: true },
       address: { type: String, required: true },
       area: { type: String, enum: ['dhaka', 'outside'], default: 'dhaka' }
     },
+
     items: { type: [orderItemSchema], validate: (v) => v.length > 0 },
     installation: { type: Boolean, default: false },
     paymentMethod: { type: String, enum: ['COD'], default: 'COD' },
+
     pricing: {
       itemCount: Number,
       subtotal: Number,
@@ -42,12 +62,13 @@ const orderSchema = new mongoose.Schema(
       delivery: Number,
       total: Number
     },
+
     deliveryDate: { type: Date, required: true },
     status: { type: String, enum: ORDER_STATUS, default: 'Pending', index: true },
     cancelReason: String,
     statusHistory: [{ status: String, at: { type: Date, default: Date.now }, _id: false }]
   },
-  { timestamps: true }   // createdAt = date the order was placed
+  { timestamps: true }
 );
 
 export default mongoose.model('Order', orderSchema);

@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { protect, authorize } from '../middleware/auth.js';
+import { protect, optionalAuth, authorize } from '../middleware/auth.js';
 import * as auth from '../controllers/authController.js';
 import * as products from '../controllers/productController.js';
 import * as orders from '../controllers/orderController.js';
@@ -33,10 +33,20 @@ router.delete('/products/:id', ...staff, products.deleteProduct);
 
 /* ---------- Orders ---------- */
 router.post('/orders/quote', orders.quote);
-router.post('/orders', ...buyer, orders.createOrder);
+
+// Guests and logged-in customers can place orders.
+router.post('/orders', optionalAuth, orders.createOrder);
+
+// Existing buyer account features remain protected.
 router.get('/orders/my', ...buyer, orders.myOrders);
+
+// Seller and admin order management remains protected.
 router.get('/orders', ...staff, orders.listOrders);
-router.get('/orders/:id', protect, orders.getOrder);
+
+// The controller checks buyer ownership, staff permissions,
+// or the guest's private access token.
+router.get('/orders/:id', optionalAuth, orders.getOrder);
+
 router.patch('/orders/:id/cancel-request', ...buyer, orders.requestCancel);
 router.patch('/orders/:id/status', ...staff, orders.updateStatus);
 router.patch('/orders/:id/cancel-decision', ...staff, orders.decideCancel);

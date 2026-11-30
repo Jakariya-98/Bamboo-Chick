@@ -1,10 +1,12 @@
 import mongoose from 'mongoose';
+import crypto from 'node:crypto';
 import Order from '../models/Order.js';
 import Product from '../models/Product.js';
 import Setting from '../models/Setting.js';
 import Counter from '../models/Counter.js';
 import { ApiError, asyncHandler } from '../utils/http.js';
 import { calculateTotals, estimateDeliveryDate, findSize, unitPrice, AREAS } from '../utils/pricing.js';
+
 
 const MAX_ITEM_LIMIT = 10;
 const MAX_TOTAL_CART_ITEMS = 20;
@@ -80,46 +82,87 @@ export const quote = asyncHandler(async (req, res) => {
 });
 
 // POST /api/orders  (buyer) — place order, reduce stock, generate slip
+
 export const createOrder = asyncHandler(async (req, res) => {
   const { items, customer = {}, installation = false } = req.body;
-  if (!customer.name || !customer.phone || !customer.address) {
+
+  if (
+    !customer.name?.trim() ||
+    !customer.phone?.trim() ||
+    !customer.address?.trim()
+  ) {
     throw new ApiError(400, 'Name, phone and address are required');
   }
+
   const area = normaliseArea(customer.area);
   const lines = await priceItems(items);
   const settings = await Setting.getStore();
 
-  // Reserve stock. The $gte check stops two buyers from buying the last item at once.
+// Only logged-in buyers are connected to a buyer account.
+// Guests, sellers and admins receive private guest access.
+const isBuyer = req.user?.role === 'buyer';
+
+const guestAccessToken = isBuyer
+  ? null
+  : crypto.randomBytes(32).toString('hex');
+
+  const guestAccessTokenHash = guestAccessToken
+    ? crypto.createHash('sha256').update(guestAccessToken).digest('hex')
+    : undefined;
+
+  // Reserve stock.
   const reserved = [];
+
   try {
     for (const line of lines) {
       const ok = await Product.findOneAndUpdate(
         { _id: line.product, stock: { $gte: line.qty } },
         { $inc: { stock: -line.qty } }
       );
+
       if (!ok) throw new ApiError(409, `Not enough stock for ${line.name}`);
       reserved.push(line);
     }
   } catch (err) {
-    // put back anything already reserved
-    await Promise.all(reserved.map((l) => Product.updateOne({ _id: l.product }, { $inc: { stock: l.qty } })));
+    await Promise.all(
+      reserved.map((l) =>
+        Product.updateOne({ _id: l.product }, { $inc: { stock: l.qty } })
+      )
+    );
     throw err;
   }
 
   const seq = await Counter.next('order');
+
   const order = await Order.create({
     orderNo: `BC-${seq}`,
-    buyer: req.user._id,
-    customer: { name: customer.name, phone: customer.phone, address: customer.address, area },
+   buyer: isBuyer ? req.user._id : null,
+    guestAccessTokenHash,
+    customer: {
+      name: customer.name.trim(),
+      phone: customer.phone.trim(),
+      address: customer.address.trim(),
+      area
+    },
     items: lines,
     installation: Boolean(installation),
-    pricing: calculateTotals(lines, settings, { area, installation: Boolean(installation) }),
+    pricing: calculateTotals(lines, settings, {
+      area,
+      installation: Boolean(installation)
+    }),
     deliveryDate: estimateDeliveryDate(settings, area),
     statusHistory: [{ status: 'Pending' }]
   });
 
-  res.status(201).json(order);
+  const result = order.toObject();
+  delete result.guestAccessTokenHash;
+
+  res.status(201).json({
+    ...result,
+    guestAccessToken
+  });
 });
+
 
 // GET /api/orders/my  (buyer)
 export const myOrders = asyncHandler(async (req, res) => {
@@ -127,13 +170,61 @@ export const myOrders = asyncHandler(async (req, res) => {
   res.json(orders);
 });
 
-// GET /api/orders/:id  (owner, seller, admin) — the order slip
+
 export const getOrder = asyncHandler(async (req, res) => {
-  const order = await loadOrder(req.params.id);
-  const isOwner = String(order.buyer) === String(req.user._id);
-  if (!isOwner && !['seller', 'admin'].includes(req.user.role)) throw new ApiError(403, 'Not your order');
-  res.json(order);
+  const query = mongoose.isValidObjectId(req.params.id)
+    ? { _id: req.params.id }
+    : { orderNo: req.params.id };
+
+  // Include the private token hash for verification.
+  const order = await Order.findOne(query).select('+guestAccessTokenHash');
+
+  if (!order) throw new ApiError(404, 'Order not found');
+
+  // Check whether the logged-in user owns this order.
+  const isOwner =
+    req.user &&
+    order.buyer &&
+    String(order.buyer) === String(req.user._id);
+
+  // Sellers and admins can access orders for management.
+  const isStaff =
+    req.user &&
+    ['seller', 'admin'].includes(req.user.role);
+
+  // Guests must provide their private order access token.
+  const guestToken = req.headers['x-guest-order-token'];
+
+  let validGuestToken = false;
+
+  if (guestToken && order.guestAccessTokenHash) {
+    const submittedHash = crypto
+      .createHash('sha256')
+      .update(guestToken)
+      .digest('hex');
+
+    const savedHash = order.guestAccessTokenHash;
+
+    validGuestToken =
+      submittedHash.length === savedHash.length &&
+      crypto.timingSafeEqual(
+        Buffer.from(submittedHash, 'hex'),
+        Buffer.from(savedHash, 'hex')
+      );
+  }
+
+  if (!isOwner && !isStaff && !validGuestToken) {
+    throw new ApiError(403, 'You do not have permission to view this order');
+  }
+
+  const result = order.toObject();
+
+  // Never expose the private token hash to the client.
+  delete result.guestAccessTokenHash;
+
+  res.json(result);
 });
+
 
 // PATCH /api/orders/:id/cancel-request  (buyer) { reason } — "Cancel order" story
 export const requestCancel = asyncHandler(async (req, res) => {

@@ -1,0 +1,24 @@
+{
+  "name": "bamboo-chick",
+  "private": true,
+  "description": "Bamboo Chick \u2014 CSE-412 Team 02 (React client + Express/MongoDB server)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dev": "concurrently -n api,web -c green,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "node --test tests/ui-check.mjs tests/merge-ui.mjs tests/panel-ui.mjs tests/control-inventory.mjs tests/homepage-ui.mjs",
+    "test:all": "npm test && npm run test:ui",
+    "test:audit": "node tests/source-audit.mjs && node tests/deep-audit.mjs",
+    "test:setup": "node tests/install-audit-tool.mjs",
+    "release:locks": "node tests/release-locks.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "10.1.0",
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": "^22.22.0 || >=24.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+import { test, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { registerHooks } from 'node:module';
+import { readFileSync } from 'node:fs';
+const original=globalThis.fetch;const calls=[];let failure=false;
+globalThis.fetch=async(url,opts)=>{calls.push({url,opts});return{ok:!failure,status:failure?401:200,json:async()=>failure?{message:'Please log in'}:{items:[],unread:0}}};
+const hook=registerHooks({load(url,ctx,next){if(url.endsWith('/client/src/api/client.js'))return{format:'module',shortCircuit:true,source:readFileSync(new URL(url),'utf8').replace('import.meta.env.VITE_API_URL',"'/api'")};return next(url,ctx)}});
+const {api,tokenStore}=await import('../client/src/api/client.js');
+after(()=>{globalThis.fetch=original;hook.deregister();tokenStore.clear()});
+test('notification list uses GET and current authentication token',async()=>{tokenStore.set('unit-test-token');await api.notifications();assert.equal(calls.at(-1).url,'/api/notifications');assert.equal(calls.at(-1).opts.method,'GET');assert.equal(calls.at(-1).opts.headers.Authorization,'Bearer unit-test-token')});
+test('read-one and read-all use PATCH against separate endpoints',async()=>{await api.readNotification('a'.repeat(24));assert.equal(calls.at(-1).url,`/api/notifications/${'a'.repeat(24)}/read`);assert.equal(calls.at(-1).opts.method,'PATCH');await api.readAllNotifications();assert.equal(calls.at(-1).url,'/api/notifications/read-all');assert.equal(calls.at(-1).opts.method,'PATCH')});
+test('monthly report query correctly sends YYYY-MM',async()=>{await api.monthlyReport('2026-11');assert.equal(calls.at(-1).url,'/api/reports/monthly?month=2026-11')});
+test('API exposes authentication failure to bell without swallowing error',async()=>{failure=true;try{await assert.rejects(api.notifications(),e=>e.status===401&&e.message==='Please log in')}finally{failure=false}});

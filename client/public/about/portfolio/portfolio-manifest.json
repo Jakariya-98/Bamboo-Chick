@@ -1,0 +1,927 @@
+{
+  "source": "Profile of Bamboo Chick.pdf",
+  "pages": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "photoCount": 65,
+  "photos": [
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p12-01.webp",
+      "bbox": [
+        519.96,
+        73.43,
+        637.09,
+        192.35
+      ],
+      "imageObject": 498,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p12-02.webp",
+      "bbox": [
+        650.87,
+        74.07,
+        768.0,
+        192.99
+      ],
+      "imageObject": 499,
+      "pixelWidth": 376,
+      "pixelHeight": 381
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p12-03.webp",
+      "bbox": [
+        389.05,
+        75.22,
+        506.18,
+        194.14
+      ],
+      "imageObject": 501,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p12-04.webp",
+      "bbox": [
+        257.02,
+        76.36,
+        374.15,
+        195.28
+      ],
+      "imageObject": 491,
+      "pixelWidth": 376,
+      "pixelHeight": 381
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p12-05.webp",
+      "bbox": [
+        519.96,
+        201.13,
+        637.09,
+        320.05
+      ],
+      "imageObject": 490,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p12-06.webp",
+      "bbox": [
+        650.87,
+        204.49,
+        768.0,
+        323.41
+      ],
+      "imageObject": 496,
+      "pixelWidth": 376,
+      "pixelHeight": 381
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 7,
+      "file": "/about/portfolio/profile-project-p12-07.webp",
+      "bbox": [
+        257.02,
+        205.41,
+        374.15,
+        324.33
+      ],
+      "imageObject": 500,
+      "pixelWidth": 376,
+      "pixelHeight": 381
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 8,
+      "file": "/about/portfolio/profile-project-p12-08.webp",
+      "bbox": [
+        388.35,
+        206.7,
+        505.48,
+        325.62
+      ],
+      "imageObject": 497,
+      "pixelWidth": 376,
+      "pixelHeight": 381
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 9,
+      "file": "/about/portfolio/profile-project-p12-09.webp",
+      "bbox": [
+        257.02,
+        334.04,
+        374.15,
+        452.96
+      ],
+      "imageObject": 494,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 10,
+      "file": "/about/portfolio/profile-project-p12-10.webp",
+      "bbox": [
+        389.05,
+        334.04,
+        506.18,
+        452.96
+      ],
+      "imageObject": 493,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 11,
+      "file": "/about/portfolio/profile-project-p12-11.webp",
+      "bbox": [
+        519.96,
+        334.04,
+        637.09,
+        452.96
+      ],
+      "imageObject": 492,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 12,
+      "sequenceOnPage": 12,
+      "file": "/about/portfolio/profile-project-p12-12.webp",
+      "bbox": [
+        650.87,
+        334.04,
+        768.0,
+        452.96
+      ],
+      "imageObject": 495,
+      "pixelWidth": 376,
+      "pixelHeight": 382
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p13-01.webp",
+      "bbox": [
+        30.0,
+        84.0,
+        270.59,
+        244.39
+      ],
+      "imageObject": 509,
+      "pixelWidth": 770,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p13-02.webp",
+      "bbox": [
+        276.59,
+        84.0,
+        516.0,
+        245.29
+      ],
+      "imageObject": 504,
+      "pixelWidth": 767,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p13-03.webp",
+      "bbox": [
+        522.0,
+        84.0,
+        763.18,
+        245.29
+      ],
+      "imageObject": 505,
+      "pixelWidth": 773,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p13-04.webp",
+      "bbox": [
+        30.0,
+        270.89,
+        270.59,
+        430.82
+      ],
+      "imageObject": 506,
+      "pixelWidth": 770,
+      "pixelHeight": 513
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p13-05.webp",
+      "bbox": [
+        276.59,
+        270.89,
+        517.25,
+        430.82
+      ],
+      "imageObject": 507,
+      "pixelWidth": 771,
+      "pixelHeight": 513
+    },
+    {
+      "pdfPage": 13,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p13-06.webp",
+      "bbox": [
+        522.59,
+        270.89,
+        763.18,
+        430.82
+      ],
+      "imageObject": 508,
+      "pixelWidth": 771,
+      "pixelHeight": 513
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p14-01.webp",
+      "bbox": [
+        278.66,
+        83.79,
+        516.0,
+        244.39
+      ],
+      "imageObject": 518,
+      "pixelWidth": 761,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p14-02.webp",
+      "bbox": [
+        522.59,
+        83.79,
+        763.18,
+        245.29
+      ],
+      "imageObject": 515,
+      "pixelWidth": 771,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p14-03.webp",
+      "bbox": [
+        30.0,
+        84.89,
+        270.59,
+        244.39
+      ],
+      "imageObject": 514,
+      "pixelWidth": 770,
+      "pixelHeight": 512
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p14-04.webp",
+      "bbox": [
+        278.66,
+        270.9,
+        516.0,
+        432.0
+      ],
+      "imageObject": 517,
+      "pixelWidth": 761,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p14-05.webp",
+      "bbox": [
+        30.0,
+        270.9,
+        270.59,
+        431.29
+      ],
+      "imageObject": 516,
+      "pixelWidth": 770,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 14,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p14-06.webp",
+      "bbox": [
+        522.0,
+        270.9,
+        763.18,
+        431.29
+      ],
+      "imageObject": 519,
+      "pixelWidth": 773,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p15-01.webp",
+      "bbox": [
+        276.66,
+        84.0,
+        517.25,
+        243.93
+      ],
+      "imageObject": 531,
+      "pixelWidth": 771,
+      "pixelHeight": 513
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p15-02.webp",
+      "bbox": [
+        30.3,
+        84.0,
+        270.6,
+        244.39
+      ],
+      "imageObject": 527,
+      "pixelWidth": 770,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p15-03.webp",
+      "bbox": [
+        522.0,
+        84.0,
+        763.18,
+        244.39
+      ],
+      "imageObject": 528,
+      "pixelWidth": 773,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p15-04.webp",
+      "bbox": [
+        522.0,
+        270.0,
+        763.18,
+        428.49
+      ],
+      "imageObject": 530,
+      "pixelWidth": 773,
+      "pixelHeight": 508
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p15-05.webp",
+      "bbox": [
+        30.3,
+        270.89,
+        270.6,
+        430.6
+      ],
+      "imageObject": 529,
+      "pixelWidth": 770,
+      "pixelHeight": 512
+    },
+    {
+      "pdfPage": 15,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p15-06.webp",
+      "bbox": [
+        276.59,
+        270.9,
+        517.18,
+        431.29
+      ],
+      "imageObject": 526,
+      "pixelWidth": 770,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p16-01.webp",
+      "bbox": [
+        277.3,
+        84.89,
+        516.0,
+        244.39
+      ],
+      "imageObject": 535,
+      "pixelWidth": 765,
+      "pixelHeight": 512
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p16-02.webp",
+      "bbox": [
+        522.59,
+        84.89,
+        763.18,
+        244.39
+      ],
+      "imageObject": 536,
+      "pixelWidth": 771,
+      "pixelHeight": 512
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p16-03.webp",
+      "bbox": [
+        30.0,
+        84.9,
+        270.59,
+        244.54
+      ],
+      "imageObject": 534,
+      "pixelWidth": 770,
+      "pixelHeight": 512
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p16-04.webp",
+      "bbox": [
+        30.0,
+        270.0,
+        270.59,
+        431.29
+      ],
+      "imageObject": 537,
+      "pixelWidth": 770,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p16-05.webp",
+      "bbox": [
+        276.59,
+        270.0,
+        516.0,
+        431.29
+      ],
+      "imageObject": 538,
+      "pixelWidth": 767,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 16,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p16-06.webp",
+      "bbox": [
+        521.78,
+        270.9,
+        763.18,
+        431.29
+      ],
+      "imageObject": 539,
+      "pixelWidth": 774,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p17-01.webp",
+      "bbox": [
+        522.59,
+        84.0,
+        763.18,
+        244.86
+      ],
+      "imageObject": 544,
+      "pixelWidth": 771,
+      "pixelHeight": 516
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p17-02.webp",
+      "bbox": [
+        30.0,
+        84.0,
+        270.0,
+        245.29
+      ],
+      "imageObject": 542,
+      "pixelWidth": 768,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p17-03.webp",
+      "bbox": [
+        276.59,
+        84.0,
+        516.0,
+        245.29
+      ],
+      "imageObject": 543,
+      "pixelWidth": 767,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p17-04.webp",
+      "bbox": [
+        524.93,
+        269.39,
+        765.52,
+        430.95
+      ],
+      "imageObject": 547,
+      "pixelWidth": 771,
+      "pixelHeight": 518
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p17-05.webp",
+      "bbox": [
+        30.0,
+        269.46,
+        270.59,
+        430.39
+      ],
+      "imageObject": 545,
+      "pixelWidth": 770,
+      "pixelHeight": 516
+    },
+    {
+      "pdfPage": 17,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p17-06.webp",
+      "bbox": [
+        276.59,
+        270.0,
+        517.25,
+        430.39
+      ],
+      "imageObject": 546,
+      "pixelWidth": 771,
+      "pixelHeight": 514
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p18-01.webp",
+      "bbox": [
+        30.0,
+        84.0,
+        270.59,
+        245.29
+      ],
+      "imageObject": 550,
+      "pixelWidth": 770,
+      "pixelHeight": 517
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p18-02.webp",
+      "bbox": [
+        276.59,
+        84.89,
+        516.0,
+        246.45
+      ],
+      "imageObject": 551,
+      "pixelWidth": 767,
+      "pixelHeight": 518
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p18-03.webp",
+      "bbox": [
+        522.59,
+        84.9,
+        763.18,
+        245.29
+      ],
+      "imageObject": 555,
+      "pixelWidth": 771,
+      "pixelHeight": 514
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p18-04.webp",
+      "bbox": [
+        30.0,
+        270.9,
+        270.59,
+        431.29
+      ],
+      "imageObject": 552,
+      "pixelWidth": 770,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p18-05.webp",
+      "bbox": [
+        276.59,
+        270.9,
+        516.0,
+        431.29
+      ],
+      "imageObject": 553,
+      "pixelWidth": 767,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 18,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p18-06.webp",
+      "bbox": [
+        522.0,
+        270.9,
+        763.18,
+        431.29
+      ],
+      "imageObject": 554,
+      "pixelWidth": 773,
+      "pixelHeight": 515
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p19-01.webp",
+      "bbox": [
+        446.52,
+        78.0,
+        547.77,
+        258.0
+      ],
+      "imageObject": 561,
+      "pixelWidth": 325,
+      "pixelHeight": 577
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p19-02.webp",
+      "bbox": [
+        558.0,
+        78.0,
+        693.0,
+        258.0
+      ],
+      "imageObject": 564,
+      "pixelWidth": 433,
+      "pixelHeight": 577
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p19-03.webp",
+      "bbox": [
+        48.0,
+        78.18,
+        182.88,
+        258.02
+      ],
+      "imageObject": 558,
+      "pixelWidth": 433,
+      "pixelHeight": 576
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p19-04.webp",
+      "bbox": [
+        192.0,
+        78.18,
+        326.88,
+        258.02
+      ],
+      "imageObject": 559,
+      "pixelWidth": 433,
+      "pixelHeight": 576
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p19-05.webp",
+      "bbox": [
+        336.0,
+        78.18,
+        437.16,
+        258.02
+      ],
+      "imageObject": 560,
+      "pixelWidth": 324,
+      "pixelHeight": 576
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p19-06.webp",
+      "bbox": [
+        560.61,
+        286.13,
+        696.0,
+        454.52
+      ],
+      "imageObject": 567,
+      "pixelWidth": 435,
+      "pixelHeight": 540
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 7,
+      "file": "/about/portfolio/profile-project-p19-07.webp",
+      "bbox": [
+        48.0,
+        286.17,
+        173.93,
+        454.52
+      ],
+      "imageObject": 563,
+      "pixelWidth": 404,
+      "pixelHeight": 540
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 8,
+      "file": "/about/portfolio/profile-project-p19-08.webp",
+      "bbox": [
+        336.0,
+        286.17,
+        430.7,
+        454.52
+      ],
+      "imageObject": 562,
+      "pixelWidth": 304,
+      "pixelHeight": 540
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 9,
+      "file": "/about/portfolio/profile-project-p19-09.webp",
+      "bbox": [
+        446.43,
+        286.17,
+        548.24,
+        454.52
+      ],
+      "imageObject": 566,
+      "pixelWidth": 327,
+      "pixelHeight": 540
+    },
+    {
+      "pdfPage": 19,
+      "sequenceOnPage": 10,
+      "file": "/about/portfolio/profile-project-p19-10.webp",
+      "bbox": [
+        192.0,
+        288.03,
+        316.87,
+        454.52
+      ],
+      "imageObject": 565,
+      "pixelWidth": 400,
+      "pixelHeight": 534
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 1,
+      "file": "/about/portfolio/profile-project-p20-01.webp",
+      "bbox": [
+        48.0,
+        84.0,
+        211.92,
+        229.83
+      ],
+      "imageObject": 570,
+      "pixelWidth": 526,
+      "pixelHeight": 468
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 2,
+      "file": "/about/portfolio/profile-project-p20-02.webp",
+      "bbox": [
+        228.0,
+        84.0,
+        377.89,
+        229.83
+      ],
+      "imageObject": 571,
+      "pixelWidth": 481,
+      "pixelHeight": 468
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 3,
+      "file": "/about/portfolio/profile-project-p20-03.webp",
+      "bbox": [
+        394.47,
+        84.0,
+        540.0,
+        229.83
+      ],
+      "imageObject": 572,
+      "pixelWidth": 466,
+      "pixelHeight": 468
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 4,
+      "file": "/about/portfolio/profile-project-p20-04.webp",
+      "bbox": [
+        558.85,
+        84.0,
+        726.0,
+        229.83
+      ],
+      "imageObject": 573,
+      "pixelWidth": 536,
+      "pixelHeight": 468
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 5,
+      "file": "/about/portfolio/profile-project-p20-05.webp",
+      "bbox": [
+        578.36,
+        280.98,
+        732.0,
+        425.1
+      ],
+      "imageObject": 576,
+      "pixelWidth": 493,
+      "pixelHeight": 462
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 6,
+      "file": "/about/portfolio/profile-project-p20-06.webp",
+      "bbox": [
+        48.0,
+        282.0,
+        272.66,
+        425.1
+      ],
+      "imageObject": 574,
+      "pixelWidth": 720,
+      "pixelHeight": 459
+    },
+    {
+      "pdfPage": 20,
+      "sequenceOnPage": 7,
+      "file": "/about/portfolio/profile-project-p20-07.webp",
+      "bbox": [
+        289.41,
+        282.0,
+        558.0,
+        425.1
+      ],
+      "imageObject": 575,
+      "pixelWidth": 860,
+      "pixelHeight": 459
+    }
+  ]
+}

@@ -1,0 +1,3033 @@
+{
+  "source": "Profile of Bamboo Chick.pdf",
+  "pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "count": 201,
+  "countsByPage": {
+    "8": 38,
+    "9": 55,
+    "10": 47,
+    "11": 61
+  },
+  "logos": [
+    {
+      "sourcePage": 8,
+      "pageSequence": 1,
+      "row": 1,
+      "column": 1,
+      "pdfImageXref": 175,
+      "bbox": [
+        88.4,
+        86.5,
+        143.69,
+        141.8
+      ],
+      "name": "Client & friend 001 · PDF p.8",
+      "image": "/about/profile-client-p08-01.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 2,
+      "row": 1,
+      "column": 2,
+      "pdfImageXref": 181,
+      "bbox": [
+        167.47,
+        86.5,
+        222.77,
+        141.8
+      ],
+      "name": "Client & friend 002 · PDF p.8",
+      "image": "/about/profile-client-p08-02.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 3,
+      "row": 1,
+      "column": 3,
+      "pdfImageXref": 179,
+      "bbox": [
+        249.73,
+        86.5,
+        295.65,
+        141.8
+      ],
+      "name": "Client & friend 003 · PDF p.8",
+      "image": "/about/profile-client-p08-03.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 4,
+      "row": 1,
+      "column": 4,
+      "pdfImageXref": 177,
+      "bbox": [
+        322.79,
+        86.5,
+        373.23,
+        141.8
+      ],
+      "name": "Client & friend 004 · PDF p.8",
+      "image": "/about/profile-client-p08-04.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 5,
+      "row": 1,
+      "column": 5,
+      "pdfImageXref": 189,
+      "bbox": [
+        394.7,
+        86.5,
+        450.7,
+        141.8
+      ],
+      "name": "Client & friend 005 · PDF p.8",
+      "image": "/about/profile-client-p08-05.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 6,
+      "row": 1,
+      "column": 6,
+      "pdfImageXref": 185,
+      "bbox": [
+        473.47,
+        78.0,
+        528.77,
+        133.3
+      ],
+      "name": "Client & friend 006 · PDF p.8",
+      "image": "/about/profile-client-p08-06.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 7,
+      "row": 1,
+      "column": 7,
+      "pdfImageXref": 183,
+      "bbox": [
+        551.47,
+        78.0,
+        606.77,
+        133.3
+      ],
+      "name": "Client & friend 007 · PDF p.8",
+      "image": "/about/profile-client-p08-07.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 8,
+      "row": 1,
+      "column": 8,
+      "pdfImageXref": 191,
+      "bbox": [
+        627.02,
+        78.0,
+        679.07,
+        133.3
+      ],
+      "name": "Client & friend 008 · PDF p.8",
+      "image": "/about/profile-client-p08-08.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 9,
+      "row": 2,
+      "column": 1,
+      "pdfImageXref": 187,
+      "bbox": [
+        88.4,
+        167.7,
+        141.18,
+        220.67
+      ],
+      "name": "Client & friend 009 · PDF p.8",
+      "image": "/about/profile-client-p08-09.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 10,
+      "row": 2,
+      "column": 2,
+      "pdfImageXref": 193,
+      "bbox": [
+        169.82,
+        167.7,
+        222.97,
+        220.67
+      ],
+      "name": "Client & friend 010 · PDF p.8",
+      "image": "/about/profile-client-p08-10.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 11,
+      "row": 2,
+      "column": 3,
+      "pdfImageXref": 195,
+      "bbox": [
+        240.0,
+        163.69,
+        300.29,
+        223.98
+      ],
+      "name": "a2i",
+      "image": "/about/profile-client-p08-11.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 12,
+      "row": 2,
+      "column": 4,
+      "pdfImageXref": 208,
+      "bbox": [
+        319.72,
+        163.69,
+        370.88,
+        214.85
+      ],
+      "name": "Client & friend 012 · PDF p.8",
+      "image": "/about/profile-client-p08-12.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 13,
+      "row": 2,
+      "column": 5,
+      "pdfImageXref": 220,
+      "bbox": [
+        396.88,
+        160.68,
+        456.26,
+        220.06
+      ],
+      "name": "Rotary International",
+      "image": "/about/profile-client-p08-13.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 14,
+      "row": 2,
+      "column": 6,
+      "pdfImageXref": 206,
+      "bbox": [
+        474.53,
+        153.68,
+        534.34,
+        213.49
+      ],
+      "name": "Client & friend 014 · PDF p.8",
+      "image": "/about/profile-client-p08-14.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 15,
+      "row": 2,
+      "column": 7,
+      "pdfImageXref": 200,
+      "bbox": [
+        556.27,
+        160.67,
+        609.23,
+        213.63
+      ],
+      "name": "United Nations",
+      "image": "/about/profile-client-p08-15.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 16,
+      "row": 2,
+      "column": 8,
+      "pdfImageXref": 212,
+      "bbox": [
+        641.14,
+        158.17,
+        672.86,
+        207.68
+      ],
+      "name": "Client & friend 016 · PDF p.8",
+      "image": "/about/profile-client-p08-16.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 17,
+      "row": 3,
+      "column": 1,
+      "pdfImageXref": 218,
+      "bbox": [
+        87.22,
+        254.76,
+        180.36,
+        278.14
+      ],
+      "name": "Madina Group",
+      "image": "/about/profile-client-p08-17.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 18,
+      "row": 3,
+      "column": 2,
+      "pdfImageXref": 219,
+      "bbox": [
+        191.73,
+        240.38,
+        234.0,
+        286.33
+      ],
+      "name": "Client & friend 018 · PDF p.8",
+      "image": "/about/profile-client-p08-18.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 19,
+      "row": 3,
+      "column": 3,
+      "pdfImageXref": 216,
+      "bbox": [
+        252.35,
+        236.74,
+        294.0,
+        288.38
+      ],
+      "name": "SQUARE",
+      "image": "/about/profile-client-p08-19.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 20,
+      "row": 3,
+      "column": 4,
+      "pdfImageXref": 197,
+      "bbox": [
+        306.95,
+        246.38,
+        402.01,
+        277.21
+      ],
+      "name": "State University of Bangladesh",
+      "image": "/about/profile-client-p08-20.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 21,
+      "row": 3,
+      "column": 5,
+      "pdfImageXref": 198,
+      "bbox": [
+        404.96,
+        249.56,
+        492.0,
+        279.15
+      ],
+      "name": "University of Liberal Arts Bangladesh",
+      "image": "/about/profile-client-p08-21.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 22,
+      "row": 3,
+      "column": 6,
+      "pdfImageXref": 202,
+      "bbox": [
+        494.5,
+        232.38,
+        540.0,
+        289.98
+      ],
+      "name": "Client & friend 022 · PDF p.8",
+      "image": "/about/profile-client-p08-22.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 23,
+      "row": 3,
+      "column": 7,
+      "pdfImageXref": 223,
+      "bbox": [
+        560.77,
+        239.73,
+        609.22,
+        285.39
+      ],
+      "name": "Client & friend 023 · PDF p.8",
+      "image": "/about/profile-client-p08-23.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 24,
+      "row": 3,
+      "column": 8,
+      "pdfImageXref": 204,
+      "bbox": [
+        636.0,
+        234.38,
+        690.0,
+        288.38
+      ],
+      "name": "Client & friend 024 · PDF p.8",
+      "image": "/about/profile-client-p08-24.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 25,
+      "row": 4,
+      "column": 1,
+      "pdfImageXref": 210,
+      "bbox": [
+        87.22,
+        314.01,
+        201.38,
+        344.83
+      ],
+      "name": "Bangladesh Parjatan Corporation",
+      "image": "/about/profile-client-p08-25.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 26,
+      "row": 4,
+      "column": 2,
+      "pdfImageXref": 214,
+      "bbox": [
+        210.0,
+        314.89,
+        311.36,
+        348.29
+      ],
+      "name": "Client & friend 026 · PDF p.8",
+      "image": "/about/profile-client-p08-26.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 27,
+      "row": 4,
+      "column": 3,
+      "pdfImageXref": 234,
+      "bbox": [
+        325.18,
+        328.24,
+        424.18,
+        344.74
+      ],
+      "name": "Bashundhara Group",
+      "image": "/about/profile-client-p08-27.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 28,
+      "row": 4,
+      "column": 4,
+      "pdfImageXref": 236,
+      "bbox": [
+        436.97,
+        319.12,
+        540.0,
+        344.88
+      ],
+      "name": "Grameen Bank",
+      "image": "/about/profile-client-p08-28.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 29,
+      "row": 4,
+      "column": 5,
+      "pdfImageXref": 228,
+      "bbox": [
+        550.75,
+        310.05,
+        622.75,
+        347.85
+      ],
+      "name": "BRAC",
+      "image": "/about/profile-client-p08-29.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 30,
+      "row": 4,
+      "column": 6,
+      "pdfImageXref": 224,
+      "bbox": [
+        642.0,
+        304.34,
+        682.54,
+        344.88
+      ],
+      "name": "Client & friend 030 · PDF p.8",
+      "image": "/about/profile-client-p08-30.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 31,
+      "row": 5,
+      "column": 1,
+      "pdfImageXref": 227,
+      "bbox": [
+        103.51,
+        389.84,
+        183.88,
+        408.0
+      ],
+      "name": "BEXIMCO",
+      "image": "/about/profile-client-p08-31.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 32,
+      "row": 5,
+      "column": 2,
+      "pdfImageXref": 226,
+      "bbox": [
+        201.48,
+        368.49,
+        262.78,
+        414.0
+      ],
+      "name": "Asian Development Bank",
+      "image": "/about/profile-client-p08-32.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 33,
+      "row": 5,
+      "column": 3,
+      "pdfImageXref": 231,
+      "bbox": [
+        270.15,
+        384.0,
+        364.74,
+        412.26
+      ],
+      "name": "High Commission of India",
+      "image": "/about/profile-client-p08-33.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 34,
+      "row": 5,
+      "column": 4,
+      "pdfImageXref": 230,
+      "bbox": [
+        372.76,
+        366.73,
+        396.0,
+        413.21
+      ],
+      "name": "UNDP",
+      "image": "/about/profile-client-p08-34.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 35,
+      "row": 5,
+      "column": 5,
+      "pdfImageXref": 222,
+      "bbox": [
+        402.0,
+        370.95,
+        488.84,
+        413.21
+      ],
+      "name": "The Raintree Dhaka",
+      "image": "/about/profile-client-p08-35.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 36,
+      "row": 5,
+      "column": 6,
+      "pdfImageXref": 232,
+      "bbox": [
+        498.0,
+        361.13,
+        551.1,
+        414.0
+      ],
+      "name": "Client & friend 036 · PDF p.8",
+      "image": "/about/profile-client-p08-36.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 37,
+      "row": 5,
+      "column": 7,
+      "pdfImageXref": 240,
+      "bbox": [
+        564.0,
+        360.0,
+        629.23,
+        409.55
+      ],
+      "name": "Berger",
+      "image": "/about/profile-client-p08-37.webp"
+    },
+    {
+      "sourcePage": 8,
+      "pageSequence": 38,
+      "row": 5,
+      "column": 8,
+      "pdfImageXref": 238,
+      "bbox": [
+        636.0,
+        368.48,
+        684.94,
+        411.45
+      ],
+      "name": "Client & friend 038 · PDF p.8",
+      "image": "/about/profile-client-p08-38.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 1,
+      "row": 1,
+      "column": 1,
+      "pdfImageXref": 250,
+      "bbox": [
+        78.0,
+        98.77,
+        120.0,
+        140.77
+      ],
+      "name": "Client & friend 039 · PDF p.9",
+      "image": "/about/profile-client-p09-01.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 2,
+      "row": 1,
+      "column": 2,
+      "pdfImageXref": 248,
+      "bbox": [
+        131.95,
+        98.63,
+        182.62,
+        138.48
+      ],
+      "name": "Client & friend 040 · PDF p.9",
+      "image": "/about/profile-client-p09-02.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 3,
+      "row": 1,
+      "column": 3,
+      "pdfImageXref": 249,
+      "bbox": [
+        188.62,
+        93.11,
+        231.3,
+        140.26
+      ],
+      "name": "Client & friend 041 · PDF p.9",
+      "image": "/about/profile-client-p09-03.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 4,
+      "row": 1,
+      "column": 4,
+      "pdfImageXref": 251,
+      "bbox": [
+        245.47,
+        101.89,
+        283.84,
+        140.26
+      ],
+      "name": "Client & friend 042 · PDF p.9",
+      "image": "/about/profile-client-p09-04.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 5,
+      "row": 1,
+      "column": 5,
+      "pdfImageXref": 252,
+      "bbox": [
+        296.1,
+        99.53,
+        337.34,
+        140.77
+      ],
+      "name": "Client & friend 043 · PDF p.9",
+      "image": "/about/profile-client-p09-05.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 6,
+      "row": 1,
+      "column": 6,
+      "pdfImageXref": 254,
+      "bbox": [
+        347.66,
+        105.91,
+        420.46,
+        141.52
+      ],
+      "name": "Client & friend 044 · PDF p.9",
+      "image": "/about/profile-client-p09-06.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 7,
+      "row": 1,
+      "column": 7,
+      "pdfImageXref": 255,
+      "bbox": [
+        430.22,
+        100.91,
+        472.63,
+        143.32
+      ],
+      "name": "Client & friend 045 · PDF p.9",
+      "image": "/about/profile-client-p09-07.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 8,
+      "row": 1,
+      "column": 8,
+      "pdfImageXref": 256,
+      "bbox": [
+        483.24,
+        101.68,
+        537.6,
+        140.48
+      ],
+      "name": "Client & friend 046 · PDF p.9",
+      "image": "/about/profile-client-p09-08.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 9,
+      "row": 1,
+      "column": 9,
+      "pdfImageXref": 257,
+      "bbox": [
+        543.45,
+        99.53,
+        616.96,
+        145.38
+      ],
+      "name": "Client & friend 047 · PDF p.9",
+      "image": "/about/profile-client-p09-09.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 10,
+      "row": 1,
+      "column": 10,
+      "pdfImageXref": 265,
+      "bbox": [
+        628.36,
+        114.58,
+        694.02,
+        140.26
+      ],
+      "name": "Client & friend 048 · PDF p.9",
+      "image": "/about/profile-client-p09-10.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 11,
+      "row": 2,
+      "column": 1,
+      "pdfImageXref": 258,
+      "bbox": [
+        74.17,
+        160.75,
+        122.62,
+        214.75
+      ],
+      "name": "Client & friend 049 · PDF p.9",
+      "image": "/about/profile-client-p09-11.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 12,
+      "row": 2,
+      "column": 2,
+      "pdfImageXref": 260,
+      "bbox": [
+        130.37,
+        172.75,
+        189.9,
+        209.8
+      ],
+      "name": "Sky View Restaurant",
+      "image": "/about/profile-client-p09-12.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 13,
+      "row": 2,
+      "column": 3,
+      "pdfImageXref": 259,
+      "bbox": [
+        197.58,
+        171.7,
+        260.62,
+        208.75
+      ],
+      "name": "Studio Amis",
+      "image": "/about/profile-client-p09-13.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 14,
+      "row": 2,
+      "column": 4,
+      "pdfImageXref": 313,
+      "bbox": [
+        283.81,
+        179.46,
+        359.46,
+        203.1
+      ],
+      "name": "Projukti Group",
+      "image": "/about/profile-client-p09-14.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 15,
+      "row": 2,
+      "column": 5,
+      "pdfImageXref": 320,
+      "bbox": [
+        369.38,
+        178.05,
+        456.0,
+        202.4
+      ],
+      "name": "Client & friend 053 · PDF p.9",
+      "image": "/about/profile-client-p09-15.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 16,
+      "row": 2,
+      "column": 6,
+      "pdfImageXref": 264,
+      "bbox": [
+        462.0,
+        167.27,
+        498.42,
+        208.75
+      ],
+      "name": "Client & friend 054 · PDF p.9",
+      "image": "/about/profile-client-p09-16.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 17,
+      "row": 2,
+      "column": 7,
+      "pdfImageXref": 306,
+      "bbox": [
+        504.0,
+        176.41,
+        570.38,
+        209.8
+      ],
+      "name": "Client & friend 055 · PDF p.9",
+      "image": "/about/profile-client-p09-17.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 18,
+      "row": 2,
+      "column": 8,
+      "pdfImageXref": 269,
+      "bbox": [
+        578.62,
+        167.26,
+        617.77,
+        213.22
+      ],
+      "name": "Client & friend 056 · PDF p.9",
+      "image": "/about/profile-client-p09-18.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 19,
+      "row": 2,
+      "column": 9,
+      "pdfImageXref": 262,
+      "bbox": [
+        629.31,
+        188.95,
+        701.46,
+        206.99
+      ],
+      "name": "Client & friend 057 · PDF p.9",
+      "image": "/about/profile-client-p09-19.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 20,
+      "row": 3,
+      "column": 1,
+      "pdfImageXref": 261,
+      "bbox": [
+        72.0,
+        231.57,
+        127.09,
+        261.42
+      ],
+      "name": "Client & friend 058 · PDF p.9",
+      "image": "/about/profile-client-p09-20.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 21,
+      "row": 3,
+      "column": 2,
+      "pdfImageXref": 244,
+      "bbox": [
+        132.19,
+        241.98,
+        209.96,
+        261.42
+      ],
+      "name": "Client & friend 059 · PDF p.9",
+      "image": "/about/profile-client-p09-21.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 22,
+      "row": 3,
+      "column": 3,
+      "pdfImageXref": 247,
+      "bbox": [
+        209.96,
+        242.64,
+        288.02,
+        263.3
+      ],
+      "name": "Client & friend 060 · PDF p.9",
+      "image": "/about/profile-client-p09-22.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 23,
+      "row": 3,
+      "column": 4,
+      "pdfImageXref": 245,
+      "bbox": [
+        283.84,
+        237.94,
+        357.83,
+        261.42
+      ],
+      "name": "Nando's",
+      "image": "/about/profile-client-p09-23.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 24,
+      "row": 3,
+      "column": 5,
+      "pdfImageXref": 270,
+      "bbox": [
+        360.55,
+        236.61,
+        440.62,
+        263.3
+      ],
+      "name": "Client & friend 062 · PDF p.9",
+      "image": "/about/profile-client-p09-24.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 25,
+      "row": 3,
+      "column": 6,
+      "pdfImageXref": 272,
+      "bbox": [
+        446.62,
+        243.33,
+        536.05,
+        261.42
+      ],
+      "name": "Client & friend 063 · PDF p.9",
+      "image": "/about/profile-client-p09-25.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 26,
+      "row": 3,
+      "column": 7,
+      "pdfImageXref": 274,
+      "bbox": [
+        542.62,
+        240.63,
+        598.67,
+        259.8
+      ],
+      "name": "Daraz",
+      "image": "/about/profile-client-p09-26.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 27,
+      "row": 3,
+      "column": 8,
+      "pdfImageXref": 276,
+      "bbox": [
+        609.76,
+        236.39,
+        704.24,
+        262.98
+      ],
+      "name": "Democracy International",
+      "image": "/about/profile-client-p09-27.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 28,
+      "row": 4,
+      "column": 1,
+      "pdfImageXref": 267,
+      "bbox": [
+        72.5,
+        280.75,
+        131.16,
+        322.98
+      ],
+      "name": "Client & friend 066 · PDF p.9",
+      "image": "/about/profile-client-p09-28.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 29,
+      "row": 4,
+      "column": 2,
+      "pdfImageXref": 278,
+      "bbox": [
+        140.62,
+        281.72,
+        181.88,
+        322.98
+      ],
+      "name": "Client & friend 067 · PDF p.9",
+      "image": "/about/profile-client-p09-29.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 30,
+      "row": 4,
+      "column": 3,
+      "pdfImageXref": 279,
+      "bbox": [
+        194.62,
+        280.75,
+        236.29,
+        322.98
+      ],
+      "name": "Client & friend 068 · PDF p.9",
+      "image": "/about/profile-client-p09-30.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 31,
+      "row": 4,
+      "column": 4,
+      "pdfImageXref": 282,
+      "bbox": [
+        248.62,
+        281.74,
+        289.6,
+        322.98
+      ],
+      "name": "Client & friend 069 · PDF p.9",
+      "image": "/about/profile-client-p09-31.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 32,
+      "row": 4,
+      "column": 5,
+      "pdfImageXref": 280,
+      "bbox": [
+        299.74,
+        290.4,
+        362.62,
+        316.24
+      ],
+      "name": "Client & friend 070 · PDF p.9",
+      "image": "/about/profile-client-p09-32.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 33,
+      "row": 4,
+      "column": 6,
+      "pdfImageXref": 283,
+      "bbox": [
+        374.62,
+        290.4,
+        461.27,
+        316.75
+      ],
+      "name": "Client & friend 071 · PDF p.9",
+      "image": "/about/profile-client-p09-33.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 34,
+      "row": 4,
+      "column": 7,
+      "pdfImageXref": 315,
+      "bbox": [
+        471.46,
+        286.11,
+        513.67,
+        316.04
+      ],
+      "name": "Client & friend 072 · PDF p.9",
+      "image": "/about/profile-client-p09-34.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 35,
+      "row": 4,
+      "column": 8,
+      "pdfImageXref": 318,
+      "bbox": [
+        515.15,
+        270.54,
+        556.82,
+        316.04
+      ],
+      "name": "Client & friend 073 · PDF p.9",
+      "image": "/about/profile-client-p09-35.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 36,
+      "row": 4,
+      "column": 9,
+      "pdfImageXref": 285,
+      "bbox": [
+        558.96,
+        281.73,
+        620.61,
+        316.24
+      ],
+      "name": "Client & friend 074 · PDF p.9",
+      "image": "/about/profile-client-p09-36.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 37,
+      "row": 4,
+      "column": 10,
+      "pdfImageXref": 307,
+      "bbox": [
+        627.32,
+        288.49,
+        698.25,
+        313.66
+      ],
+      "name": "Giallo",
+      "image": "/about/profile-client-p09-37.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 38,
+      "row": 5,
+      "column": 1,
+      "pdfImageXref": 317,
+      "bbox": [
+        69.01,
+        361.23,
+        144.74,
+        386.66
+      ],
+      "name": "Client & friend 076 · PDF p.9",
+      "image": "/about/profile-client-p09-38.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 39,
+      "row": 5,
+      "column": 2,
+      "pdfImageXref": 286,
+      "bbox": [
+        157.86,
+        346.05,
+        209.96,
+        385.98
+      ],
+      "name": "Client & friend 077 · PDF p.9",
+      "image": "/about/profile-client-p09-39.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 40,
+      "row": 5,
+      "column": 3,
+      "pdfImageXref": 288,
+      "bbox": [
+        218.97,
+        345.12,
+        261.35,
+        387.5
+      ],
+      "name": "Client & friend 078 · PDF p.9",
+      "image": "/about/profile-client-p09-40.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 41,
+      "row": 5,
+      "column": 4,
+      "pdfImageXref": 290,
+      "bbox": [
+        267.9,
+        346.28,
+        324.29,
+        386.35
+      ],
+      "name": "Client & friend 079 · PDF p.9",
+      "image": "/about/profile-client-p09-41.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 42,
+      "row": 5,
+      "column": 5,
+      "pdfImageXref": 303,
+      "bbox": [
+        333.18,
+        345.12,
+        374.25,
+        387.5
+      ],
+      "name": "Client & friend 080 · PDF p.9",
+      "image": "/about/profile-client-p09-42.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 43,
+      "row": 5,
+      "column": 6,
+      "pdfImageXref": 293,
+      "bbox": [
+        384.06,
+        342.89,
+        426.82,
+        396.0
+      ],
+      "name": "Client & friend 081 · PDF p.9",
+      "image": "/about/profile-client-p09-43.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 44,
+      "row": 5,
+      "column": 7,
+      "pdfImageXref": 302,
+      "bbox": [
+        434.5,
+        348.6,
+        481.42,
+        383.43
+      ],
+      "name": "Client & friend 082 · PDF p.9",
+      "image": "/about/profile-client-p09-44.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 45,
+      "row": 5,
+      "column": 8,
+      "pdfImageXref": 310,
+      "bbox": [
+        492.0,
+        348.6,
+        545.04,
+        377.53
+      ],
+      "name": "Client & friend 083 · PDF p.9",
+      "image": "/about/profile-client-p09-45.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 46,
+      "row": 5,
+      "column": 9,
+      "pdfImageXref": 296,
+      "bbox": [
+        552.8,
+        342.89,
+        590.62,
+        380.71
+      ],
+      "name": "Client & friend 084 · PDF p.9",
+      "image": "/about/profile-client-p09-46.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 47,
+      "row": 5,
+      "column": 10,
+      "pdfImageXref": 299,
+      "bbox": [
+        605.16,
+        342.89,
+        644.61,
+        382.34
+      ],
+      "name": "Client & friend 085 · PDF p.9",
+      "image": "/about/profile-client-p09-47.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 48,
+      "row": 5,
+      "column": 11,
+      "pdfImageXref": 300,
+      "bbox": [
+        657.0,
+        342.44,
+        698.89,
+        384.33
+      ],
+      "name": "Client & friend 086 · PDF p.9",
+      "image": "/about/profile-client-p09-48.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 49,
+      "row": 6,
+      "column": 1,
+      "pdfImageXref": 311,
+      "bbox": [
+        72.0,
+        396.0,
+        126.0,
+        450.0
+      ],
+      "name": "Client & friend 087 · PDF p.9",
+      "image": "/about/profile-client-p09-49.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 50,
+      "row": 6,
+      "column": 2,
+      "pdfImageXref": 297,
+      "bbox": [
+        150.0,
+        415.75,
+        237.6,
+        435.3
+      ],
+      "name": "Client & friend 088 · PDF p.9",
+      "image": "/about/profile-client-p09-50.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 51,
+      "row": 6,
+      "column": 3,
+      "pdfImageXref": 301,
+      "bbox": [
+        246.0,
+        411.66,
+        339.82,
+        437.78
+      ],
+      "name": "Client & friend 089 · PDF p.9",
+      "image": "/about/profile-client-p09-51.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 52,
+      "row": 6,
+      "column": 4,
+      "pdfImageXref": 295,
+      "bbox": [
+        342.0,
+        409.55,
+        419.52,
+        437.78
+      ],
+      "name": "Client & friend 090 · PDF p.9",
+      "image": "/about/profile-client-p09-52.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 53,
+      "row": 6,
+      "column": 5,
+      "pdfImageXref": 291,
+      "bbox": [
+        426.0,
+        413.79,
+        510.0,
+        432.22
+      ],
+      "name": "Client & friend 091 · PDF p.9",
+      "image": "/about/profile-client-p09-53.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 54,
+      "row": 6,
+      "column": 6,
+      "pdfImageXref": 308,
+      "bbox": [
+        517.63,
+        415.75,
+        647.2,
+        433.17
+      ],
+      "name": "Client & friend 092 · PDF p.9",
+      "image": "/about/profile-client-p09-54.webp"
+    },
+    {
+      "sourcePage": 9,
+      "pageSequence": 55,
+      "row": 6,
+      "column": 7,
+      "pdfImageXref": 305,
+      "bbox": [
+        649.6,
+        403.04,
+        709.63,
+        434.45
+      ],
+      "name": "Client & friend 093 · PDF p.9",
+      "image": "/about/profile-client-p09-55.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 1,
+      "row": 1,
+      "column": 1,
+      "pdfImageXref": 396,
+      "bbox": [
+        66.96,
+        102.0,
+        132.0,
+        148.13
+      ],
+      "name": "Client & friend 094 · PDF p.10",
+      "image": "/about/profile-client-p10-01.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 2,
+      "row": 1,
+      "column": 2,
+      "pdfImageXref": 357,
+      "bbox": [
+        134.58,
+        113.72,
+        210.0,
+        144.89
+      ],
+      "name": "Client & friend 095 · PDF p.10",
+      "image": "/about/profile-client-p10-02.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 3,
+      "row": 1,
+      "column": 3,
+      "pdfImageXref": 385,
+      "bbox": [
+        212.88,
+        102.0,
+        270.0,
+        153.41
+      ],
+      "name": "Client & friend 096 · PDF p.10",
+      "image": "/about/profile-client-p10-03.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 4,
+      "row": 1,
+      "column": 4,
+      "pdfImageXref": 343,
+      "bbox": [
+        275.72,
+        102.0,
+        354.0,
+        157.91
+      ],
+      "name": "Fakir Fashion",
+      "image": "/about/profile-client-p10-04.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 5,
+      "row": 1,
+      "column": 5,
+      "pdfImageXref": 363,
+      "bbox": [
+        364.91,
+        108.84,
+        408.0,
+        157.21
+      ],
+      "name": "Client & friend 098 · PDF p.10",
+      "image": "/about/profile-client-p10-05.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 6,
+      "row": 1,
+      "column": 6,
+      "pdfImageXref": 335,
+      "bbox": [
+        414.0,
+        126.64,
+        483.61,
+        150.12
+      ],
+      "name": "ntbdazaar",
+      "image": "/about/profile-client-p10-06.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 7,
+      "row": 1,
+      "column": 7,
+      "pdfImageXref": 375,
+      "bbox": [
+        490.14,
+        129.3,
+        583.9,
+        153.66
+      ],
+      "name": "Client & friend 100 · PDF p.10",
+      "image": "/about/profile-client-p10-07.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 8,
+      "row": 1,
+      "column": 8,
+      "pdfImageXref": 391,
+      "bbox": [
+        593.04,
+        129.3,
+        667.65,
+        152.89
+      ],
+      "name": "Client & friend 101 · PDF p.10",
+      "image": "/about/profile-client-p10-08.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 9,
+      "row": 1,
+      "column": 9,
+      "pdfImageXref": 398,
+      "bbox": [
+        672.55,
+        106.27,
+        714.16,
+        164.43
+      ],
+      "name": "Client & friend 102 · PDF p.10",
+      "image": "/about/profile-client-p10-09.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 10,
+      "row": 2,
+      "column": 1,
+      "pdfImageXref": 341,
+      "bbox": [
+        73.64,
+        167.67,
+        126.0,
+        219.19
+      ],
+      "name": "Client & friend 103 · PDF p.10",
+      "image": "/about/profile-client-p10-10.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 11,
+      "row": 2,
+      "column": 2,
+      "pdfImageXref": 337,
+      "bbox": [
+        137.97,
+        167.63,
+        186.0,
+        218.57
+      ],
+      "name": "Client & friend 104 · PDF p.10",
+      "image": "/about/profile-client-p10-11.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 12,
+      "row": 2,
+      "column": 3,
+      "pdfImageXref": 332,
+      "bbox": [
+        197.31,
+        167.62,
+        248.76,
+        218.85
+      ],
+      "name": "Client & friend 105 · PDF p.10",
+      "image": "/about/profile-client-p10-12.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 13,
+      "row": 2,
+      "column": 4,
+      "pdfImageXref": 381,
+      "bbox": [
+        256.43,
+        162.0,
+        338.84,
+        224.71
+      ],
+      "name": "Client & friend 106 · PDF p.10",
+      "image": "/about/profile-client-p10-13.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 14,
+      "row": 2,
+      "column": 5,
+      "pdfImageXref": 350,
+      "bbox": [
+        352.55,
+        168.65,
+        408.0,
+        224.1
+      ],
+      "name": "Client & friend 107 · PDF p.10",
+      "image": "/about/profile-client-p10-14.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 15,
+      "row": 2,
+      "column": 6,
+      "pdfImageXref": 377,
+      "bbox": [
+        420.97,
+        164.44,
+        480.0,
+        223.47
+      ],
+      "name": "Client & friend 108 · PDF p.10",
+      "image": "/about/profile-client-p10-15.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 16,
+      "row": 2,
+      "column": 7,
+      "pdfImageXref": 399,
+      "bbox": [
+        496.94,
+        173.34,
+        557.71,
+        218.57
+      ],
+      "name": "Client & friend 109 · PDF p.10",
+      "image": "/about/profile-client-p10-16.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 17,
+      "row": 2,
+      "column": 8,
+      "pdfImageXref": 361,
+      "bbox": [
+        570.0,
+        183.19,
+        638.04,
+        221.01
+      ],
+      "name": "Client & friend 110 · PDF p.10",
+      "image": "/about/profile-client-p10-17.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 18,
+      "row": 2,
+      "column": 9,
+      "pdfImageXref": 394,
+      "bbox": [
+        663.37,
+        180.36,
+        712.92,
+        221.01
+      ],
+      "name": "Client & friend 111 · PDF p.10",
+      "image": "/about/profile-client-p10-18.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 19,
+      "row": 3,
+      "column": 1,
+      "pdfImageXref": 366,
+      "bbox": [
+        73.85,
+        236.55,
+        168.63,
+        266.0
+      ],
+      "name": "Client & friend 112 · PDF p.10",
+      "image": "/about/profile-client-p10-19.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 20,
+      "row": 3,
+      "column": 2,
+      "pdfImageXref": 388,
+      "bbox": [
+        181.96,
+        235.4,
+        278.65,
+        266.0
+      ],
+      "name": "Client & friend 113 · PDF p.10",
+      "image": "/about/profile-client-p10-20.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 21,
+      "row": 3,
+      "column": 3,
+      "pdfImageXref": 369,
+      "bbox": [
+        292.91,
+        237.05,
+        391.09,
+        264.0
+      ],
+      "name": "Client & friend 114 · PDF p.10",
+      "image": "/about/profile-client-p10-21.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 22,
+      "row": 3,
+      "column": 4,
+      "pdfImageXref": 383,
+      "bbox": [
+        406.3,
+        236.83,
+        537.62,
+        264.0
+      ],
+      "name": "Client & friend 115 · PDF p.10",
+      "image": "/about/profile-client-p10-22.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 23,
+      "row": 3,
+      "column": 5,
+      "pdfImageXref": 367,
+      "bbox": [
+        552.22,
+        237.05,
+        630.34,
+        264.0
+      ],
+      "name": "Client & friend 116 · PDF p.10",
+      "image": "/about/profile-client-p10-23.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 24,
+      "row": 3,
+      "column": 6,
+      "pdfImageXref": 364,
+      "bbox": [
+        645.82,
+        233.97,
+        731.39,
+        267.45
+      ],
+      "name": "Client & friend 117 · PDF p.10",
+      "image": "/about/profile-client-p10-24.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 25,
+      "row": 4,
+      "column": 1,
+      "pdfImageXref": 389,
+      "bbox": [
+        72.9,
+        282.0,
+        120.37,
+        329.47
+      ],
+      "name": "Client & friend 118 · PDF p.10",
+      "image": "/about/profile-client-p10-25.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 26,
+      "row": 4,
+      "column": 2,
+      "pdfImageXref": 323,
+      "bbox": [
+        133.55,
+        283.07,
+        178.19,
+        327.71
+      ],
+      "name": "Client & friend 119 · PDF p.10",
+      "image": "/about/profile-client-p10-26.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 27,
+      "row": 4,
+      "column": 3,
+      "pdfImageXref": 349,
+      "bbox": [
+        186.0,
+        298.41,
+        362.87,
+        332.2
+      ],
+      "name": "Client & friend 120 · PDF p.10",
+      "image": "/about/profile-client-p10-27.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 28,
+      "row": 4,
+      "column": 4,
+      "pdfImageXref": 345,
+      "bbox": [
+        373.48,
+        284.21,
+        454.32,
+        325.46
+      ],
+      "name": "Client & friend 121 · PDF p.10",
+      "image": "/about/profile-client-p10-28.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 29,
+      "row": 4,
+      "column": 5,
+      "pdfImageXref": 373,
+      "bbox": [
+        473.37,
+        296.25,
+        577.39,
+        326.36
+      ],
+      "name": "Client & friend 122 · PDF p.10",
+      "image": "/about/profile-client-p10-29.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 30,
+      "row": 4,
+      "column": 6,
+      "pdfImageXref": 325,
+      "bbox": [
+        579.01,
+        290.05,
+        656.7,
+        326.36
+      ],
+      "name": "Client & friend 123 · PDF p.10",
+      "image": "/about/profile-client-p10-30.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 31,
+      "row": 4,
+      "column": 7,
+      "pdfImageXref": 328,
+      "bbox": [
+        664.79,
+        283.44,
+        731.38,
+        319.8
+      ],
+      "name": "Client & friend 124 · PDF p.10",
+      "image": "/about/profile-client-p10-31.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 32,
+      "row": 5,
+      "column": 1,
+      "pdfImageXref": 326,
+      "bbox": [
+        75.16,
+        350.58,
+        120.39,
+        395.8
+      ],
+      "name": "Client & friend 125 · PDF p.10",
+      "image": "/about/profile-client-p10-32.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 33,
+      "row": 5,
+      "column": 2,
+      "pdfImageXref": 339,
+      "bbox": [
+        138.96,
+        356.87,
+        217.96,
+        389.61
+      ],
+      "name": "Client & friend 126 · PDF p.10",
+      "image": "/about/profile-client-p10-33.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 34,
+      "row": 5,
+      "column": 3,
+      "pdfImageXref": 330,
+      "bbox": [
+        234.18,
+        342.47,
+        278.64,
+        389.58
+      ],
+      "name": "Client & friend 127 · PDF p.10",
+      "image": "/about/profile-client-p10-34.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 35,
+      "row": 5,
+      "column": 4,
+      "pdfImageXref": 355,
+      "bbox": [
+        290.49,
+        364.47,
+        393.49,
+        387.88
+      ],
+      "name": "Client & friend 128 · PDF p.10",
+      "image": "/about/profile-client-p10-35.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 36,
+      "row": 5,
+      "column": 5,
+      "pdfImageXref": 352,
+      "bbox": [
+        408.71,
+        349.94,
+        453.72,
+        390.11
+      ],
+      "name": "Client & friend 129 · PDF p.10",
+      "image": "/about/profile-client-p10-36.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 37,
+      "row": 5,
+      "column": 6,
+      "pdfImageXref": 359,
+      "bbox": [
+        473.95,
+        342.47,
+        548.4,
+        386.17
+      ],
+      "name": "Client & friend 130 · PDF p.10",
+      "image": "/about/profile-client-p10-37.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 38,
+      "row": 5,
+      "column": 7,
+      "pdfImageXref": 400,
+      "bbox": [
+        545.36,
+        346.64,
+        628.61,
+        389.09
+      ],
+      "name": "Client & friend 131 · PDF p.10",
+      "image": "/about/profile-client-p10-38.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 39,
+      "row": 5,
+      "column": 8,
+      "pdfImageXref": 395,
+      "bbox": [
+        633.49,
+        342.46,
+        696.7,
+        386.1
+      ],
+      "name": "Client & friend 132 · PDF p.10",
+      "image": "/about/profile-client-p10-39.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 40,
+      "row": 5,
+      "column": 9,
+      "pdfImageXref": 379,
+      "bbox": [
+        696.02,
+        339.32,
+        738.67,
+        384.2
+      ],
+      "name": "Client & friend 133 · PDF p.10",
+      "image": "/about/profile-client-p10-40.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 41,
+      "row": 6,
+      "column": 1,
+      "pdfImageXref": 347,
+      "bbox": [
+        80.97,
+        414.1,
+        220.13,
+        434.7
+      ],
+      "name": "Client & friend 134 · PDF p.10",
+      "image": "/about/profile-client-p10-41.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 42,
+      "row": 6,
+      "column": 2,
+      "pdfImageXref": 387,
+      "bbox": [
+        234.0,
+        412.03,
+        359.31,
+        439.12
+      ],
+      "name": "Client & friend 135 · PDF p.10",
+      "image": "/about/profile-client-p10-42.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 43,
+      "row": 6,
+      "column": 3,
+      "pdfImageXref": 390,
+      "bbox": [
+        364.91,
+        412.24,
+        463.18,
+        442.12
+      ],
+      "name": "Client & friend 136 · PDF p.10",
+      "image": "/about/profile-client-p10-43.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 44,
+      "row": 6,
+      "column": 4,
+      "pdfImageXref": 353,
+      "bbox": [
+        468.0,
+        415.04,
+        513.39,
+        444.14
+      ],
+      "name": "Client & friend 137 · PDF p.10",
+      "image": "/about/profile-client-p10-44.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 45,
+      "row": 6,
+      "column": 5,
+      "pdfImageXref": 334,
+      "bbox": [
+        528.0,
+        413.72,
+        558.43,
+        444.14
+      ],
+      "name": "Client & friend 138 · PDF p.10",
+      "image": "/about/profile-client-p10-45.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 46,
+      "row": 6,
+      "column": 6,
+      "pdfImageXref": 393,
+      "bbox": [
+        571.5,
+        412.02,
+        630.0,
+        442.58
+      ],
+      "name": "Client & friend 139 · PDF p.10",
+      "image": "/about/profile-client-p10-46.webp"
+    },
+    {
+      "sourcePage": 10,
+      "pageSequence": 47,
+      "row": 6,
+      "column": 7,
+      "pdfImageXref": 371,
+      "bbox": [
+        641.44,
+        405.5,
+        679.89,
+        456.0
+      ],
+      "name": "Client & friend 140 · PDF p.10",
+      "image": "/about/profile-client-p10-47.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 1,
+      "row": 1,
+      "column": 1,
+      "pdfImageXref": 403,
+      "bbox": [
+        56.28,
+        98.7,
+        100.4,
+        138.0
+      ],
+      "name": "Client & friend 141 · PDF p.11",
+      "image": "/about/profile-client-p11-01.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 2,
+      "row": 1,
+      "column": 2,
+      "pdfImageXref": 409,
+      "bbox": [
+        108.0,
+        123.72,
+        203.8,
+        140.71
+      ],
+      "name": "Client & friend 142 · PDF p.11",
+      "image": "/about/profile-client-p11-02.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 3,
+      "row": 1,
+      "column": 3,
+      "pdfImageXref": 407,
+      "bbox": [
+        218.67,
+        123.72,
+        324.0,
+        145.08
+      ],
+      "name": "Client & friend 143 · PDF p.11",
+      "image": "/about/profile-client-p11-03.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 4,
+      "row": 1,
+      "column": 4,
+      "pdfImageXref": 411,
+      "bbox": [
+        342.0,
+        125.57,
+        417.28,
+        145.45
+      ],
+      "name": "Client & friend 144 · PDF p.11",
+      "image": "/about/profile-client-p11-04.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 5,
+      "row": 1,
+      "column": 5,
+      "pdfImageXref": 405,
+      "bbox": [
+        435.55,
+        123.72,
+        516.0,
+        147.85
+      ],
+      "name": "Client & friend 145 · PDF p.11",
+      "image": "/about/profile-client-p11-05.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 6,
+      "row": 1,
+      "column": 6,
+      "pdfImageXref": 412,
+      "bbox": [
+        526.61,
+        120.0,
+        618.0,
+        149.7
+      ],
+      "name": "Boolean Technologies (BD) Limited",
+      "image": "/about/profile-client-p11-06.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 7,
+      "row": 1,
+      "column": 7,
+      "pdfImageXref": 421,
+      "bbox": [
+        624.0,
+        125.75,
+        688.78,
+        145.26
+      ],
+      "name": "Client & friend 147 · PDF p.11",
+      "image": "/about/profile-client-p11-07.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 8,
+      "row": 2,
+      "column": 1,
+      "pdfImageXref": 422,
+      "bbox": [
+        56.28,
+        163.68,
+        99.79,
+        207.19
+      ],
+      "name": "Client & friend 148 · PDF p.11",
+      "image": "/about/profile-client-p11-08.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 9,
+      "row": 2,
+      "column": 2,
+      "pdfImageXref": 420,
+      "bbox": [
+        114.0,
+        159.87,
+        161.32,
+        206.4
+      ],
+      "name": "Client & friend 149 · PDF p.11",
+      "image": "/about/profile-client-p11-09.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 10,
+      "row": 2,
+      "column": 3,
+      "pdfImageXref": 479,
+      "bbox": [
+        172.41,
+        156.0,
+        222.0,
+        205.59
+      ],
+      "name": "Client & friend 150 · PDF p.11",
+      "image": "/about/profile-client-p11-10.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 11,
+      "row": 2,
+      "column": 4,
+      "pdfImageXref": 469,
+      "bbox": [
+        228.0,
+        156.0,
+        279.85,
+        207.85
+      ],
+      "name": "Client & friend 151 · PDF p.11",
+      "image": "/about/profile-client-p11-11.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 12,
+      "row": 2,
+      "column": 5,
+      "pdfImageXref": 462,
+      "bbox": [
+        293.16,
+        164.92,
+        348.0,
+        203.74
+      ],
+      "name": "ICB Islamic Bank",
+      "image": "/about/profile-client-p11-12.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 13,
+      "row": 2,
+      "column": 6,
+      "pdfImageXref": 482,
+      "bbox": [
+        357.73,
+        163.58,
+        396.0,
+        201.85
+      ],
+      "name": "Client & friend 153 · PDF p.11",
+      "image": "/about/profile-client-p11-13.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 14,
+      "row": 2,
+      "column": 7,
+      "pdfImageXref": 430,
+      "bbox": [
+        406.3,
+        161.02,
+        492.0,
+        209.19
+      ],
+      "name": "Biman Bangladesh Airlines",
+      "image": "/about/profile-client-p11-14.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 15,
+      "row": 2,
+      "column": 8,
+      "pdfImageXref": 423,
+      "bbox": [
+        495.66,
+        171.85,
+        565.03,
+        206.53
+      ],
+      "name": "Client & friend 155 · PDF p.11",
+      "image": "/about/profile-client-p11-15.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 16,
+      "row": 2,
+      "column": 9,
+      "pdfImageXref": 418,
+      "bbox": [
+        576.0,
+        171.85,
+        629.23,
+        207.85
+      ],
+      "name": "Client & friend 156 · PDF p.11",
+      "image": "/about/profile-client-p11-16.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 17,
+      "row": 2,
+      "column": 10,
+      "pdfImageXref": 467,
+      "bbox": [
+        646.08,
+        171.85,
+        694.08,
+        205.59
+      ],
+      "name": "Client & friend 157 · PDF p.11",
+      "image": "/about/profile-client-p11-17.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 18,
+      "row": 3,
+      "column": 1,
+      "pdfImageXref": 416,
+      "bbox": [
+        66.44,
+        226.1,
+        148.88,
+        248.0
+      ],
+      "name": "Client & friend 158 · PDF p.11",
+      "image": "/about/profile-client-p11-18.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 19,
+      "row": 3,
+      "column": 2,
+      "pdfImageXref": 481,
+      "bbox": [
+        172.41,
+        226.96,
+        247.98,
+        248.0
+      ],
+      "name": "Client & friend 159 · PDF p.11",
+      "image": "/about/profile-client-p11-19.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 20,
+      "row": 3,
+      "column": 3,
+      "pdfImageXref": 427,
+      "bbox": [
+        261.11,
+        225.16,
+        360.91,
+        252.62
+      ],
+      "name": "Client & friend 160 · PDF p.11",
+      "image": "/about/profile-client-p11-20.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 21,
+      "row": 3,
+      "column": 4,
+      "pdfImageXref": 455,
+      "bbox": [
+        375.76,
+        234.83,
+        466.68,
+        252.62
+      ],
+      "name": "Client & friend 161 · PDF p.11",
+      "image": "/about/profile-client-p11-21.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 22,
+      "row": 3,
+      "column": 5,
+      "pdfImageXref": 425,
+      "bbox": [
+        478.54,
+        226.1,
+        509.99,
+        258.0
+      ],
+      "name": "The Daily Star",
+      "image": "/about/profile-client-p11-22.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 23,
+      "row": 3,
+      "column": 6,
+      "pdfImageXref": 463,
+      "bbox": [
+        516.0,
+        228.88,
+        565.03,
+        258.0
+      ],
+      "name": "Client & friend 163 · PDF p.11",
+      "image": "/about/profile-client-p11-23.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 24,
+      "row": 3,
+      "column": 7,
+      "pdfImageXref": 465,
+      "bbox": [
+        570.0,
+        234.0,
+        630.0,
+        258.0
+      ],
+      "name": "Client & friend 164 · PDF p.11",
+      "image": "/about/profile-client-p11-24.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 25,
+      "row": 3,
+      "column": 8,
+      "pdfImageXref": 478,
+      "bbox": [
+        637.37,
+        236.38,
+        702.0,
+        252.64
+      ],
+      "name": "Client & friend 165 · PDF p.11",
+      "image": "/about/profile-client-p11-25.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 26,
+      "row": 4,
+      "column": 1,
+      "pdfImageXref": 424,
+      "bbox": [
+        66.0,
+        267.93,
+        93.72,
+        301.24
+      ],
+      "name": "Client & friend 166 · PDF p.11",
+      "image": "/about/profile-client-p11-26.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 27,
+      "row": 4,
+      "column": 2,
+      "pdfImageXref": 433,
+      "bbox": [
+        109.38,
+        271.13,
+        138.47,
+        302.51
+      ],
+      "name": "Client & friend 167 · PDF p.11",
+      "image": "/about/profile-client-p11-27.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 28,
+      "row": 4,
+      "column": 3,
+      "pdfImageXref": 428,
+      "bbox": [
+        156.99,
+        268.66,
+        186.0,
+        297.76
+      ],
+      "name": "Client & friend 168 · PDF p.11",
+      "image": "/about/profile-client-p11-28.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 29,
+      "row": 4,
+      "column": 4,
+      "pdfImageXref": 426,
+      "bbox": [
+        197.21,
+        267.76,
+        240.0,
+        306.38
+      ],
+      "name": "Client & friend 169 · PDF p.11",
+      "image": "/about/profile-client-p11-29.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 30,
+      "row": 4,
+      "column": 5,
+      "pdfImageXref": 437,
+      "bbox": [
+        253.93,
+        277.5,
+        289.44,
+        303.76
+      ],
+      "name": "Client & friend 170 · PDF p.11",
+      "image": "/about/profile-client-p11-30.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 31,
+      "row": 4,
+      "column": 6,
+      "pdfImageXref": 452,
+      "bbox": [
+        305.59,
+        279.76,
+        348.34,
+        303.78
+      ],
+      "name": "Client & friend 171 · PDF p.11",
+      "image": "/about/profile-client-p11-31.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 32,
+      "row": 4,
+      "column": 7,
+      "pdfImageXref": 459,
+      "bbox": [
+        357.73,
+        279.76,
+        406.31,
+        305.38
+      ],
+      "name": "Client & friend 172 · PDF p.11",
+      "image": "/about/profile-client-p11-32.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 33,
+      "row": 4,
+      "column": 8,
+      "pdfImageXref": 436,
+      "bbox": [
+        417.28,
+        273.75,
+        453.22,
+        309.69
+      ],
+      "name": "Client & friend 173 · PDF p.11",
+      "image": "/about/profile-client-p11-33.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 34,
+      "row": 4,
+      "column": 9,
+      "pdfImageXref": 438,
+      "bbox": [
+        464.58,
+        280.9,
+        495.68,
+        312.0
+      ],
+      "name": "Client & friend 174 · PDF p.11",
+      "image": "/about/profile-client-p11-34.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 35,
+      "row": 4,
+      "column": 10,
+      "pdfImageXref": 434,
+      "bbox": [
+        505.4,
+        272.81,
+        529.1,
+        311.32
+      ],
+      "name": "Client & friend 175 · PDF p.11",
+      "image": "/about/profile-client-p11-35.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 36,
+      "row": 4,
+      "column": 11,
+      "pdfImageXref": 431,
+      "bbox": [
+        538.82,
+        275.62,
+        582.0,
+        314.58
+      ],
+      "name": "Client & friend 176 · PDF p.11",
+      "image": "/about/profile-client-p11-36.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 37,
+      "row": 4,
+      "column": 12,
+      "pdfImageXref": 473,
+      "bbox": [
+        582.0,
+        285.43,
+        629.08,
+        305.38
+      ],
+      "name": "Client & friend 177 · PDF p.11",
+      "image": "/about/profile-client-p11-37.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 38,
+      "row": 4,
+      "column": 13,
+      "pdfImageXref": 414,
+      "bbox": [
+        636.0,
+        284.58,
+        676.21,
+        302.68
+      ],
+      "name": "Client & friend 178 · PDF p.11",
+      "image": "/about/profile-client-p11-38.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 39,
+      "row": 4,
+      "column": 14,
+      "pdfImageXref": 419,
+      "bbox": [
+        684.67,
+        275.14,
+        719.62,
+        310.09
+      ],
+      "name": "Client & friend 179 · PDF p.11",
+      "image": "/about/profile-client-p11-39.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 40,
+      "row": 5,
+      "column": 1,
+      "pdfImageXref": 435,
+      "bbox": [
+        64.29,
+        334.79,
+        93.72,
+        361.24
+      ],
+      "name": "Client & friend 180 · PDF p.11",
+      "image": "/about/profile-client-p11-40.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 41,
+      "row": 5,
+      "column": 2,
+      "pdfImageXref": 456,
+      "bbox": [
+        108.0,
+        340.58,
+        175.08,
+        359.2
+      ],
+      "name": "NRB Bank",
+      "image": "/about/profile-client-p11-41.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 42,
+      "row": 5,
+      "column": 3,
+      "pdfImageXref": 450,
+      "bbox": [
+        177.92,
+        338.02,
+        242.79,
+        367.79
+      ],
+      "name": "Client & friend 182 · PDF p.11",
+      "image": "/about/profile-client-p11-42.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 43,
+      "row": 5,
+      "column": 4,
+      "pdfImageXref": 444,
+      "bbox": [
+        248.41,
+        338.37,
+        336.0,
+        358.95
+      ],
+      "name": "Client & friend 183 · PDF p.11",
+      "image": "/about/profile-client-p11-43.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 44,
+      "row": 5,
+      "column": 5,
+      "pdfImageXref": 453,
+      "bbox": [
+        346.08,
+        324.0,
+        390.0,
+        367.92
+      ],
+      "name": "Client & friend 184 · PDF p.11",
+      "image": "/about/profile-client-p11-44.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 45,
+      "row": 5,
+      "column": 6,
+      "pdfImageXref": 446,
+      "bbox": [
+        396.0,
+        333.42,
+        435.55,
+        363.84
+      ],
+      "name": "Client & friend 185 · PDF p.11",
+      "image": "/about/profile-client-p11-45.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 46,
+      "row": 5,
+      "column": 7,
+      "pdfImageXref": 457,
+      "bbox": [
+        451.48,
+        338.35,
+        498.01,
+        362.59
+      ],
+      "name": "Client & friend 186 · PDF p.11",
+      "image": "/about/profile-client-p11-46.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 47,
+      "row": 5,
+      "column": 8,
+      "pdfImageXref": 439,
+      "bbox": [
+        517.72,
+        326.11,
+        569.79,
+        365.81
+      ],
+      "name": "Client & friend 187 · PDF p.11",
+      "image": "/about/profile-client-p11-47.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 48,
+      "row": 5,
+      "column": 9,
+      "pdfImageXref": 448,
+      "bbox": [
+        582.0,
+        340.57,
+        650.0,
+        362.33
+      ],
+      "name": "Client & friend 188 · PDF p.11",
+      "image": "/about/profile-client-p11-48.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 49,
+      "row": 5,
+      "column": 10,
+      "pdfImageXref": 458,
+      "bbox": [
+        653.42,
+        331.38,
+        715.57,
+        363.44
+      ],
+      "name": "Client & friend 189 · PDF p.11",
+      "image": "/about/profile-client-p11-49.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 50,
+      "row": 6,
+      "column": 1,
+      "pdfImageXref": 474,
+      "bbox": [
+        60.0,
+        396.4,
+        171.92,
+        408.0
+      ],
+      "name": "Client & friend 190 · PDF p.11",
+      "image": "/about/profile-client-p11-50.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 51,
+      "row": 6,
+      "column": 2,
+      "pdfImageXref": 484,
+      "bbox": [
+        186.47,
+        388.97,
+        239.99,
+        415.93
+      ],
+      "name": "Client & friend 191 · PDF p.11",
+      "image": "/about/profile-client-p11-51.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 52,
+      "row": 6,
+      "column": 3,
+      "pdfImageXref": 468,
+      "bbox": [
+        253.51,
+        392.78,
+        294.0,
+        413.27
+      ],
+      "name": "Client & friend 192 · PDF p.11",
+      "image": "/about/profile-client-p11-52.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 53,
+      "row": 6,
+      "column": 4,
+      "pdfImageXref": 443,
+      "bbox": [
+        304.07,
+        384.0,
+        336.0,
+        415.93
+      ],
+      "name": "Client & friend 193 · PDF p.11",
+      "image": "/about/profile-client-p11-53.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 54,
+      "row": 6,
+      "column": 5,
+      "pdfImageXref": 442,
+      "bbox": [
+        348.31,
+        396.03,
+        390.0,
+        416.87
+      ],
+      "name": "Client & friend 194 · PDF p.11",
+      "image": "/about/profile-client-p11-54.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 55,
+      "row": 6,
+      "column": 6,
+      "pdfImageXref": 440,
+      "bbox": [
+        402.07,
+        394.81,
+        450.0,
+        420.0
+      ],
+      "name": "Client & friend 195 · PDF p.11",
+      "image": "/about/profile-client-p11-55.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 56,
+      "row": 6,
+      "column": 7,
+      "pdfImageXref": 413,
+      "bbox": [
+        468.5,
+        390.0,
+        498.0,
+        419.5
+      ],
+      "name": "Client & friend 196 · PDF p.11",
+      "image": "/about/profile-client-p11-56.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 57,
+      "row": 6,
+      "column": 8,
+      "pdfImageXref": 471,
+      "bbox": [
+        510.0,
+        390.41,
+        537.41,
+        426.0
+      ],
+      "name": "Client & friend 197 · PDF p.11",
+      "image": "/about/profile-client-p11-57.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 58,
+      "row": 6,
+      "column": 9,
+      "pdfImageXref": 476,
+      "bbox": [
+        552.0,
+        400.71,
+        600.23,
+        420.0
+      ],
+      "name": "Client & friend 198 · PDF p.11",
+      "image": "/about/profile-client-p11-58.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 59,
+      "row": 6,
+      "column": 10,
+      "pdfImageXref": 460,
+      "bbox": [
+        610.36,
+        403.08,
+        666.0,
+        420.0
+      ],
+      "name": "Client & friend 199 · PDF p.11",
+      "image": "/about/profile-client-p11-59.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 60,
+      "row": 6,
+      "column": 11,
+      "pdfImageXref": 432,
+      "bbox": [
+        676.3,
+        394.3,
+        708.0,
+        426.0
+      ],
+      "name": "Client & friend 200 · PDF p.11",
+      "image": "/about/profile-client-p11-60.webp"
+    },
+    {
+      "sourcePage": 11,
+      "pageSequence": 61,
+      "row": 7,
+      "column": 1,
+      "pdfImageXref": 485,
+      "bbox": [
+        510.57,
+        438.0,
+        714.0,
+        472.96
+      ],
+      "name": "Bangladesh Youth Leadership Center",
+      "image": "/about/profile-client-p11-61.webp"
+    }
+  ]
+}
